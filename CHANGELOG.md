@@ -6,6 +6,8 @@ All notable changes to [bpmn-to-image](https://github.com/bpmn-io/bpmn-to-image)
 
 ___Note:__ Yet to be released changes appear here._
 
+* `DEPS`: update to `bpmn-js@18.33.1`
+
 ## 0.10.0
 
 * `FIX`: parse `scale` as number
