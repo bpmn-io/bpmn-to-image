@@ -39,7 +39,7 @@
     "bpmn-js": "^18.33.1",
     "chalk": "^6.0.1",
     "meow": "^14.1.0",
-    "puppeteer": "^25.0.0"
+    "puppeteer": "^26.0.0"
   },
   "devDependencies": {
     "chai": "^6.0.0",

@@ -9,6 +9,7 @@ ___Note:__ Yet to be released changes appear here._
 * `DEPS`: update to `bpmn-js@18.33.1`
 * `DEPS`: update to `chalk@6.0.1`
 * `DEPS`: update to `meow@14.1.0`
+* `DEPS`: update to `puppeteer@26.0.0`
 
 ## 0.10.0
 
