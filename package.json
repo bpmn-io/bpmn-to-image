@@ -44,7 +44,7 @@
   "devDependencies": {
     "chai": "^6.3.0",
     "del": "^9.0.0",
-    "execa": "^10.0.0",
+    "execa": "^10.2.1",
     "mocha": "^12.0.3",
     "npm-run-all2": "^9.0.0"
   },
